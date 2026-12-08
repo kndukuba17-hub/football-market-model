@@ -1,0 +1,90 @@
+{
+  "n_matches": 25261,
+  "date_from": "2014-09-13",
+  "date_to": "2025-05-25",
+  "mean_overround_close": 0.0253,
+  "devig_comparison": {
+    "multiplicative": {
+      "brier": 0.58335,
+      "log_loss": 0.97947,
+      "ece": 0.00507
+    },
+    "additive": {
+      "brier": 0.58326,
+      "log_loss": 0.97933,
+      "ece": 0.00198
+    },
+    "shin": {
+      "brier": 0.58328,
+      "log_loss": 0.97934,
+      "ece": 0.00268
+    }
+  },
+  "best_devig": "additive",
+  "model": {
+    "brier": 0.61191,
+    "log_loss": 1.02128,
+    "ece": 0.00601,
+    "accuracy": 0.4901,
+    "n_eval": 16420
+  },
+  "market_close": {
+    "brier": 0.58595,
+    "log_loss": 0.9837,
+    "ece": 0.00262,
+    "accuracy": 0.5224
+  },
+  "market_open": {
+    "brier": 0.58765,
+    "log_loss": 0.98629
+  },
+  "clv": {
+    "mean_pct": -0.2101,
+    "median_pct": 0.0,
+    "share_positive": 0.4731,
+    "n_bets": 16420
+  },
+  "flat_stake": {
+    "roi_pct": -3.821,
+    "n": 16420,
+    "std_err_pct": 0.845
+  },
+  "favourite_longshot": [
+    {
+      "band": "0.00-0.10",
+      "implied_mean": 0.0743,
+      "actual_rate": 0.0751,
+      "n": 1358
+    },
+    {
+      "band": "0.10-0.20",
+      "implied_mean": 0.1579,
+      "actual_rate": 0.1476,
+      "n": 6441
+    },
+    {
+      "band": "0.20-0.35",
+      "implied_mean": 0.278,
+      "actual_rate": 0.2684,
+      "n": 24281
+    },
+    {
+      "band": "0.35-0.50",
+      "implied_mean": 0.4206,
+      "actual_rate": 0.411,
+      "n": 8935
+    },
+    {
+      "band": "0.50-0.70",
+      "implied_mean": 0.5875,
+      "actual_rate": 0.5806,
+      "n": 6170
+    },
+    {
+      "band": "0.70-1.00",
+      "implied_mean": 0.7823,
+      "actual_rate": 0.7696,
+      "n": 2075
+    }
+  ]
+}
